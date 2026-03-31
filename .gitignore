@@ -1,0 +1,7 @@
+config.json
+*.jpeg
+*.jpg
+*.png
+*.heic
+.claude/settings.local.json
+Workout Logs/
