@@ -4,4 +4,5 @@ config.json
 *.png
 *.heic
 .claude/settings.local.json
-Workout Logs/
+Workout Logs/*
+!Workout Logs/parsing-rules.md
